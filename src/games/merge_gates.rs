@@ -144,9 +144,9 @@ impl MergeGates {
 
     fn empty_cells(&self) -> Vec<(usize, usize)> {
         let mut cells = Vec::new();
-        for y in 0..SIZE {
-            for x in 0..SIZE {
-                if self.board[y][x].is_none() {
+        for (y, row) in self.board.iter().enumerate().take(SIZE) {
+            for (x, cell) in row.iter().enumerate().take(SIZE) {
+                if cell.is_none() {
                     cells.push((x, y));
                 }
             }

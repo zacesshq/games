@@ -595,8 +595,7 @@ impl Stackline {
             &[".x.", "xxx", ".x."]
         };
         let mark_y = |y: i32| ty(y) + (th - if small { 2 } else { 3 }) / 2;
-        for y in 0..H {
-            let row = &self.wells[well][y];
+        for (y, row) in self.wells[well].iter().enumerate().take(H) {
             let feedback = row.contains(&Some(Part::Feedback));
             for (x, cell) in row.iter().enumerate() {
                 let (px, py) = (tx(x as i32), ty(y as i32));
@@ -814,8 +813,8 @@ mod tests {
     #[test]
     fn a_clear_pushes_feedback_into_the_other_well() {
         let mut s = game();
-        for x in 0..W - 1 {
-            s.wells[0][H - 1][x] = Some(Part::Across);
+        for cell in s.wells[0][H - 1].iter_mut().take(W - 1) {
+            *cell = Some(Part::Across);
         }
         s.piece = Some(Piece {
             cells: vec![(0, 0, Part::Across)],

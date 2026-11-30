@@ -487,12 +487,12 @@ impl Game for Relay {
         }
         f.paint(c);
         // letters, arrows and the packet's mark are text on the floor
-        for y in ring as usize..(h - ring) as usize {
-            for x in ring as usize..(w - ring) as usize {
+        let (r0, ry, rx) = (ring as usize, (h - ring) as usize, (w - ring) as usize);
+        for (y, line) in level.map.iter().enumerate().take(ry).skip(r0) {
+            for (x, &ch) in line.iter().enumerate().take(rx).skip(r0) {
                 let tx = board.x + 1 + (x as i32 - ring) * tw;
                 let ty = board.y + 1 + (y as i32 - ring) * s;
                 let (cx, cy) = (tx + tw / 2, ty + s / 2);
-                let ch = level.map[y][x];
                 match ch {
                     'E' => {
                         let open = self.bits_left() == 0;
