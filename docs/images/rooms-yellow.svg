@@ -210,7 +210,7 @@
 <rect x="81.2" y="333" width="25.2" height="34" fill="#000000"/>
 <rect x="106.4" y="333" width="25.2" height="34" fill="#010102"/>
 <rect x="131.6" y="350" width="50.4" height="17" fill="#425b7a"/>
-<rect x="182" y="333" width="25.2" height="34" fill="#3a2926"/>
+<rect x="182" y="333" width="25.2" height="34" fill="#382624"/>
 <rect x="207.2" y="333" width="25.2" height="34" fill="#010102"/>
 <rect x="232.4" y="333" width="25.2" height="34" fill="#000000"/>
 <rect x="257.6" y="350" width="126" height="17" fill="#425b7a"/>
@@ -380,7 +380,7 @@
 <text x="845.6" y="346" fill="#e6e6e6" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="14" y="363" fill="#e6e6e6" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="72.8" y="363" fill="#ffa79b" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
-<text x="182" y="363" fill="#ffbeb5" textLength="16.8" lengthAdjust="spacingAndGlyphs">U!</text>
+<text x="182" y="363" fill="#fab7af" textLength="16.8" lengthAdjust="spacingAndGlyphs">U!</text>
 <text x="585.2" y="363" fill="#ffa79b" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
 <text x="610.4" y="363" fill="#e6e6e6" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="786.8" y="363" fill="#e6e6e6" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>

@@ -158,8 +158,8 @@ Each archive has a `.sha256` file beside it and holds the guides as well as the 
 sum, unpack the archive and put `zacess-games` (or `zacess-games.exe`) somewhere on your `PATH`.
 
 ```sh
-shasum -a 256 -c zacess-games-v1.1.0-aarch64-apple-darwin.tar.gz.sha256
-tar -xzf zacess-games-v1.1.0-aarch64-apple-darwin.tar.gz
+shasum -a 256 -c zacess-games-v1.1.1-aarch64-apple-darwin.tar.gz.sha256
+tar -xzf zacess-games-v1.1.1-aarch64-apple-darwin.tar.gz
 ```
 
 ## Documentation

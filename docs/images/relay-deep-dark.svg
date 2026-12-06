@@ -8,7 +8,7 @@
 <text x="433.99997" y="19.5" fill="#ffffff" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="13" text-anchor="middle">zacess-games relay</text>
 <g shape-rendering="crispEdges">
 <rect x="98" y="180" width="117.6" height="8.5" fill="#010000"/>
-<rect x="215.6" y="180" width="16.8" height="8.5" fill="#ffeda6"/>
+<rect x="215.6" y="180" width="16.8" height="8.5" fill="#fff5b4"/>
 <rect x="232.4" y="180" width="42" height="8.5" fill="#010000"/>
 <rect x="274.4" y="180" width="8.4" height="8.5" fill="#009800"/>
 <rect x="282.8" y="180" width="134.4" height="8.5" fill="#010000"/>
@@ -16,15 +16,15 @@
 <rect x="425.6" y="180" width="8.4" height="8.5" fill="#00cdcd"/>
 <rect x="434" y="180" width="117.6" height="8.5" fill="#010000"/>
 <rect x="425.6" y="188.5" width="16.8" height="8.5" fill="#00cdcd"/>
-<rect x="207.2" y="188.5" width="16.8" height="8.5" fill="#ffeda6"/>
-<rect x="224" y="188.5" width="8.4" height="8.5" fill="#ffdf5a"/>
-<rect x="232.4" y="188.5" width="8.4" height="8.5" fill="#806f29"/>
+<rect x="207.2" y="188.5" width="16.8" height="8.5" fill="#fff5b4"/>
+<rect x="224" y="188.5" width="8.4" height="8.5" fill="#ffed79"/>
+<rect x="232.4" y="188.5" width="8.4" height="8.5" fill="#807739"/>
 <rect x="240.8" y="188.5" width="168" height="8.5" fill="#010000"/>
 <rect x="408.8" y="188.5" width="16.8" height="8.5" fill="#9ce4e3"/>
 <rect x="98" y="188.5" width="109.2" height="17" fill="#010000"/>
-<rect x="207.2" y="197" width="8.4" height="8.5" fill="#ffeda6"/>
-<rect x="215.6" y="197" width="8.4" height="8.5" fill="#ffdf5a"/>
-<rect x="224" y="197" width="16.8" height="8.5" fill="#806f29"/>
+<rect x="207.2" y="197" width="8.4" height="8.5" fill="#fff5b4"/>
+<rect x="215.6" y="197" width="8.4" height="8.5" fill="#ffed79"/>
+<rect x="224" y="197" width="16.8" height="8.5" fill="#807739"/>
 <rect x="240.8" y="197" width="33.6" height="8.5" fill="#010000"/>
 <rect x="274.4" y="197" width="8.4" height="8.5" fill="#009800"/>
 <rect x="282.8" y="197" width="126" height="8.5" fill="#010000"/>
@@ -32,7 +32,7 @@
 <rect x="425.6" y="197" width="16.8" height="8.5" fill="#007272"/>
 <rect x="442.4" y="188.5" width="109.2" height="17" fill="#010000"/>
 <rect x="98" y="205.5" width="117.6" height="8.5" fill="#010000"/>
-<rect x="215.6" y="205.5" width="16.8" height="8.5" fill="#806f29"/>
+<rect x="215.6" y="205.5" width="16.8" height="8.5" fill="#807739"/>
 <rect x="232.4" y="205.5" width="184.8" height="8.5" fill="#010000"/>
 <rect x="417.2" y="205.5" width="8.4" height="8.5" fill="#00cdcd"/>
 <rect x="425.6" y="205.5" width="8.4" height="8.5" fill="#007272"/>
@@ -73,7 +73,7 @@
 </g>
 <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14" xml:space="preserve">
 <text x="14" y="57" fill="#b3b3b3" textLength="16.8" lengthAdjust="spacingAndGlyphs">╭─</text>
-<text x="39.2" y="57" fill="#ffdf5a" textLength="58.8" lengthAdjust="spacingAndGlyphs">◉ Relay</text>
+<text x="39.2" y="57" fill="#ffed79" textLength="58.8" lengthAdjust="spacingAndGlyphs">◉ Relay</text>
 <text x="106.4" y="57" fill="#b3b3b3" textLength="747.6" lengthAdjust="spacingAndGlyphs">· Zacess Games ──────────────────────────────────────────────────── Deep Contrast Dark ─╮</text>
 <text x="14" y="74" fill="#b3b3b3" textLength="58.8" lengthAdjust="spacingAndGlyphs">│ Score</text>
 <text x="81.2" y="74" fill="#ffffff" textLength="25.2" lengthAdjust="spacingAndGlyphs">160</text>
@@ -95,59 +95,59 @@
 <text x="14" y="159" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="845.6" y="159" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="14" y="176" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
-<text x="89.6" y="176" fill="#ffdf5a" textLength="16.8" lengthAdjust="spacingAndGlyphs">┏━</text>
+<text x="89.6" y="176" fill="#ffed79" textLength="16.8" lengthAdjust="spacingAndGlyphs">┏━</text>
 <text x="114.8" y="176" fill="#ffffff" textLength="100.8" lengthAdjust="spacingAndGlyphs">Even and odd</text>
-<text x="224" y="176" fill="#ffdf5a" textLength="336" lengthAdjust="spacingAndGlyphs">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓</text>
+<text x="224" y="176" fill="#ffed79" textLength="336" lengthAdjust="spacingAndGlyphs">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓</text>
 <text x="576.8" y="176" fill="#b3b3b3" textLength="16.8" lengthAdjust="spacingAndGlyphs">┌─</text>
 <text x="602" y="176" fill="#ffffff" textLength="50.4" lengthAdjust="spacingAndGlyphs">Packet</text>
 <text x="660.8" y="176" fill="#b3b3b3" textLength="117.6" lengthAdjust="spacingAndGlyphs">─────────────┐</text>
 <text x="845.6" y="176" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="14" y="193" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
-<text x="89.6" y="193" fill="#ffdf5a" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
+<text x="89.6" y="193" fill="#ffed79" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
 <text x="249.2" y="193" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">x</text>
-<text x="551.6" y="193" fill="#ffdf5a" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
+<text x="551.6" y="193" fill="#ffed79" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
 <text x="576.8" y="193" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="770" y="193" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="845.6" y="193" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="14" y="210" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
-<text x="89.6" y="210" fill="#ffdf5a" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
-<text x="551.6" y="210" fill="#ffdf5a" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
+<text x="89.6" y="210" fill="#ffed79" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
+<text x="551.6" y="210" fill="#ffed79" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
 <text x="576.8" y="210" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="593.6" y="210" fill="#ffffff" textLength="100.8" lengthAdjust="spacingAndGlyphs">Level 2 of 7</text>
 <text x="770" y="210" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="845.6" y="210" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="14" y="227" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
-<text x="89.6" y="227" fill="#ffdf5a" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
-<text x="551.6" y="227" fill="#ffdf5a" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
+<text x="89.6" y="227" fill="#ffed79" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
+<text x="551.6" y="227" fill="#ffed79" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
 <text x="576.8" y="227" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="593.6" y="227" fill="#ffffff" textLength="58.8" lengthAdjust="spacingAndGlyphs">Moves 3</text>
 <text x="669.2" y="227" fill="#ffffff" textLength="50.4" lengthAdjust="spacingAndGlyphs">par 13</text>
 <text x="770" y="227" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="845.6" y="227" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="14" y="244" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
-<text x="89.6" y="244" fill="#ffdf5a" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
-<text x="551.6" y="244" fill="#ffdf5a" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
+<text x="89.6" y="244" fill="#ffed79" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
+<text x="551.6" y="244" fill="#ffed79" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
 <text x="576.8" y="244" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="770" y="244" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="845.6" y="244" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="14" y="261" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
-<text x="89.6" y="261" fill="#ffdf5a" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
+<text x="89.6" y="261" fill="#ffed79" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
 <text x="299.6" y="261" fill="#ffd370" textLength="8.4" lengthAdjust="spacingAndGlyphs">y</text>
-<text x="551.6" y="261" fill="#ffdf5a" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
+<text x="551.6" y="261" fill="#ffed79" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
 <text x="576.8" y="261" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
-<text x="593.6" y="261" fill="#ffdf5a" textLength="126" lengthAdjust="spacingAndGlyphs">Next move: even</text>
+<text x="593.6" y="261" fill="#ffed79" textLength="126" lengthAdjust="spacingAndGlyphs">Next move: even</text>
 <text x="770" y="261" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="845.6" y="261" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="14" y="278" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
-<text x="89.6" y="278" fill="#ffdf5a" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
+<text x="89.6" y="278" fill="#ffed79" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
 <text x="526.4" y="278" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">⇥</text>
-<text x="551.6" y="278" fill="#ffdf5a" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
+<text x="551.6" y="278" fill="#ffed79" textLength="8.4" lengthAdjust="spacingAndGlyphs">┃</text>
 <text x="576.8" y="278" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="593.6" y="278" fill="#ffffff" textLength="100.8" lengthAdjust="spacingAndGlyphs">x gates open</text>
 <text x="770" y="278" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="845.6" y="278" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="14" y="295" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
-<text x="89.6" y="295" fill="#ffdf5a" textLength="470.4" lengthAdjust="spacingAndGlyphs">┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛</text>
+<text x="89.6" y="295" fill="#ffed79" textLength="470.4" lengthAdjust="spacingAndGlyphs">┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┛</text>
 <text x="576.8" y="295" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="593.6" y="295" fill="#ffffff" textLength="100.8" lengthAdjust="spacingAndGlyphs">y gates shut</text>
 <text x="770" y="295" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
@@ -187,7 +187,7 @@
 <text x="14" y="482" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="845.6" y="482" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="14" y="499" fill="#b3b3b3" textLength="672" lengthAdjust="spacingAndGlyphs">├───────────────────────────────────────────────────────────────────────────────</text>
-<text x="694.4" y="499" fill="#ffdf5a" textLength="126" lengthAdjust="spacingAndGlyphs">◆ Waited a move</text>
+<text x="694.4" y="499" fill="#ffed79" textLength="126" lengthAdjust="spacingAndGlyphs">◆ Waited a move</text>
 <text x="828.8" y="499" fill="#b3b3b3" textLength="25.2" lengthAdjust="spacingAndGlyphs">──┤</text>
 <text x="14" y="516" fill="#b3b3b3" textLength="8.4" lengthAdjust="spacingAndGlyphs">│</text>
 <text x="30.8" y="516" fill="#ffffff" textLength="344.4" lengthAdjust="spacingAndGlyphs">Arrows move · W wait · U undo · R restart</text>

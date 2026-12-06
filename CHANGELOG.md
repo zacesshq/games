@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-06
+
+### Changed
+
+- The games draw in the colours of [Zacess Themes 1.2.0](https://github.com/zacesshq/themes/releases/tag/v1.2.0). They take their palette from [Zacess Scenes 1.1.1](https://github.com/zacesshq/scenes/releases/tag/v1.1.1), which now carries it. Most of what moved is each theme's error colour and the terminal colours of Zacess High Contrast Light and Zacess Deep Contrast Light, which are darker. Every text colour still keeps its theme's floor.
+
 ## [1.1.0] - 2026-11-08
 
 ### Added
@@ -100,7 +106,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 - `docs/how-to-play.md` and `docs/controls.md` for every game and every key, flag, variable and setting, with 47 stills in `docs/images` that `scripts/snapshots.sh` makes again from the program.
 - CI: markdown linting, formatting, Clippy, the tests and a headless run of every game on Linux, macOS and Windows, a check that the stills are current, the release target builds, a check on the minimum Rust version (1.88) and a release workflow that attaches built binaries to the release a maintainer makes from a signed tag.
 
-[Unreleased]: https://github.com/zacesshq/games/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/zacesshq/games/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/zacesshq/games/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/zacesshq/games/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/zacesshq/games/compare/v0.4.0...v1.0.0
 [0.4.0]: https://github.com/zacesshq/games/compare/v0.3.0...v0.4.0

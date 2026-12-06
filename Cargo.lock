@@ -501,7 +501,7 @@ dependencies = [
 
 [[package]]
 name = "zacess-games"
-version = "1.1.0"
+version = "1.1.1"
 dependencies = [
  "crossterm",
  "mlua",
@@ -511,9 +511,9 @@ dependencies = [
 
 [[package]]
 name = "zacess-scenes"
-version = "1.1.0"
+version = "1.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0edf4f7fab27edd189376e75b3097affcdfae760ff438fc413406fda902d5f4f"
+checksum = "eff5105c719e2045867650a08eea084b5580af530e578e3c2f55b0f6f48649aa"
 dependencies = [
  "crossterm",
  "mlua",
